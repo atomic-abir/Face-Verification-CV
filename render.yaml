@@ -13,13 +13,9 @@ envVarGroups:
         value: Asia/Dhaka
       - key: SUPABASE_URL
         value: https://zggbavhyekqzjukucofj.supabase.co
-      - key: SUPABASE_SERVICE_ROLE_KEY
-        sync: false
-      - key: SUPABASE_ANON_KEY
-        sync: false
-      # Your Vercel URL, e.g. https://face-verification-cv.vercel.app (comma-separate several)
+      # The browser app allowed to call the APIs (comma-separate several)
       - key: CORS_ORIGIN
-        sync: false
+        value: https://face-verification-cv.vercel.app
 
 services:
   # Python face API: face detection/recognition, liveness, face images in Supabase Storage.
@@ -38,6 +34,10 @@ services:
         value: 3.12.10
       - key: FACE_STORAGE
         value: supabase
+      - key: SUPABASE_SERVICE_ROLE_KEY   # secret — enter in Render
+        sync: false
+      - key: SUPABASE_ANON_KEY           # public publishable key — enter in Render
+        sync: false
 
   # Node attendance API (Supabase PostgreSQL)
   - type: web
@@ -52,6 +52,8 @@ services:
       - fromGroup: attendance-shared
       - key: NODE_VERSION
         value: 22.18.0
-      # Public URL of diu-face-api, e.g. https://diu-face-api.onrender.com
-      - key: FACE_API_URL
+      - key: SUPABASE_SERVICE_ROLE_KEY   # secret — enter in Render
         sync: false
+      # Public URL of diu-face-api (check it in Render after creation)
+      - key: FACE_API_URL
+        value: https://diu-face-api.onrender.com
