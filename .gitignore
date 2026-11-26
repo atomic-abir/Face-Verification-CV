@@ -1,0 +1,40 @@
+# ── Secrets & credentials — never commit ─────────────────────────
+.env
+.env.*
+!.env.example
+.face_token_secret
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+
+# ── Personal / biometric data and local databases ────────────────
+python-face-api/faces/
+backups/
+server/local-db/
+*.wt
+*.sqlite
+*.db
+*.dump
+
+# ── Build output, dependencies, caches ───────────────────────────
+node_modules/
+dist/
+build/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vercel/
+.render/
+coverage/
+*.log
+npm-debug.log*
+
+# ── Editor / OS ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/

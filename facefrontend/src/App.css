@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Dark theme base: page background, default text, and dark native controls
+   (select menus, date pickers, scrollbars). */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Inter', 'Figtree', 'Montserrat', sans-serif;
+  background-color: #020617; /* slate-950 */
+  color: #e2e8f0;            /* slate-200 */
+}
+
+/* Admin page background: deep indigo band at the top fading into the dark page. */
+.bg-split {
+  background:
+    radial-gradient(1200px 400px at 20% -10%, rgba(99, 102, 241, 0.25), transparent 70%),
+    linear-gradient(to bottom, #111536 0, #0b1023 220px, #020617 460px);
+  background-color: #020617;
+}

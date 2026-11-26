@@ -1,0 +1,8 @@
+flask==3.1.3
+flask-cors==6.0.5
+numpy==2.5.5
+# headless build: same OpenCV (with YuNet/SFace face models) without desktop GUI libraries
+opencv-contrib-python-headless==5.1.0.95
+requests==2.34.2
+python-dotenv==1.2.4
+gunicorn==23.0.0
